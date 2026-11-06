@@ -188,27 +188,29 @@ msgctxt "@action:button"
 msgid "Go Next"
 msgstr "下一個"
 
-#: dateandtime/TimePicker.qml:113
+#: dateandtime/TimePicker.qml:111
 #, kde-format
-msgctxt "@action:button"
-msgid "Reset to current time"
-msgstr "回到目前時間"
+msgctxt "@label:textbox"
+msgid "Hour"
+msgstr "時"
 
-#: dateandtime/TimePicker.qml:138
+#: dateandtime/TimePicker.qml:119
 #, kde-format
-msgid "Hours"
-msgstr "小時"
+msgctxt "@label:textbox"
+msgid "Minute"
+msgstr "分"
+
+#: dateandtime/TimePopup.qml:47
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Select time"
+msgstr "選取時間"
 
 #: dateandtime/TimePicker.qml:161
 #, kde-format
 msgctxt "Time separator"
 msgid ":"
 msgstr ":"
-
-#: dateandtime/TimePicker.qml:176
-#, kde-format
-msgid "Minutes"
-msgstr "分鐘"
 
 #: formcard/aboutcomponent.cpp:28
 #, kde-format

@@ -185,27 +185,29 @@ msgctxt "@action:button"
 msgid "Go Next"
 msgstr "அடுத்ததற்கு செல்"
 
-#: dateandtime/TimePicker.qml:113
+#: dateandtime/TimePicker.qml:111
 #, kde-format
-msgctxt "@action:button"
-msgid "Reset to current time"
-msgstr "தற்போதைய நேரத்திற்கு மீட்டமை"
+msgctxt "@label:textbox"
+msgid "Hour"
+msgstr "மணி"
 
-#: dateandtime/TimePicker.qml:138
+#: dateandtime/TimePicker.qml:119
 #, kde-format
-msgid "Hours"
-msgstr "மணிநேரம்"
+msgctxt "@label:textbox"
+msgid "Minute"
+msgstr "நிமிடம்"
+
+#: dateandtime/TimePopup.qml:47
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Select time"
+msgstr "நேரத்தைத் தேர்ந்தெடு"
 
 #: dateandtime/TimePicker.qml:161
 #, kde-format
 msgctxt "Time separator"
 msgid ":"
 msgstr ":"
-
-#: dateandtime/TimePicker.qml:176
-#, kde-format
-msgid "Minutes"
-msgstr "நிமிடங்கள்"
 
 #: formcard/aboutcomponent.cpp:28
 #, kde-format

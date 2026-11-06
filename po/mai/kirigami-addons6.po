@@ -1,0 +1,32 @@
+# SPDX-FileCopyrightText: 2026 Joseph Crowell <joseph.w.crowell@gmail.com>
+# SPDX-License-Identifier: GPL-2.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: kirigami-addons\n"
+"Report-Msgid-Bugs-To: https://github.com/Sonic-DE/\n"
+"POT-Creation-Date: 2026-12-26 00:00+0000\n"
+"PO-Revision-Date: 2026-12-26 00:00+0000\n"
+"Last-Translator: Joseph Crowell <joseph.w.crowell@gmail.com>\n"
+"Language-Team: mai\n"
+"Language: mai\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: dateandtime/TimePicker.qml:111
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Hour"
+msgstr "घंटा"
+
+#: dateandtime/TimePicker.qml:119
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Minute"
+msgstr "मिनट"
+
+#: dateandtime/TimePopup.qml:47
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Select time"
+msgstr "समय चुनू"

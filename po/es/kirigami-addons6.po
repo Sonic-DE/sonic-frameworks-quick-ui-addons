@@ -187,27 +187,29 @@ msgctxt "@action:button"
 msgid "Go Next"
 msgstr "Ir al siguiente"
 
-#: dateandtime/TimePicker.qml:113
+#: dateandtime/TimePicker.qml:111
 #, kde-format
-msgctxt "@action:button"
-msgid "Reset to current time"
-msgstr "Reiniciar a la hora actual"
+msgctxt "@label:textbox"
+msgid "Hour"
+msgstr "Hora"
 
-#: dateandtime/TimePicker.qml:138
+#: dateandtime/TimePicker.qml:119
 #, kde-format
-msgid "Hours"
-msgstr "Horas"
+msgctxt "@label:textbox"
+msgid "Minute"
+msgstr "Minuto"
+
+#: dateandtime/TimePopup.qml:47
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Select time"
+msgstr "Seleccionar hora"
 
 #: dateandtime/TimePicker.qml:161
 #, kde-format
 msgctxt "Time separator"
 msgid ":"
 msgstr ":"
-
-#: dateandtime/TimePicker.qml:176
-#, kde-format
-msgid "Minutes"
-msgstr "Minutos"
 
 #: formcard/aboutcomponent.cpp:28
 #, kde-format
