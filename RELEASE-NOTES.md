@@ -5,6 +5,7 @@ Sonic Frameworks Quick UI Addons adds extra ready-made building blocks, such as 
 ## Unreleased
 
 - Choosing midnight in the time dialog now gives you midnight, even when it was already set and you only press "Select".
+- Behind the scenes: tidied up the time dialog's code.
 
 ## 1.13.1 (2026-08-04)
 
