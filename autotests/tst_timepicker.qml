@@ -101,4 +101,15 @@ TestCase {
         compare(popup.value.getHours(), data.hours);
         compare(popup.value.getMinutes(), 20);
     }
+
+    function test_popupKeepsMidnight() {
+        const midnight = new Date(2026, 0, 1, 0, 0);
+        const popup = createTemporaryObject(popupComponent, testCase, { value: midnight });
+        verify(popup);
+        popup.open();
+        tryCompare(popup, "opened", true);
+        mouseClick(popup.standardButton(QQC2.DialogButtonBox.Ok));
+        tryCompare(popup, "visible", false);
+        compare(popup.value.getTime(), midnight.getTime());
+    }
 }

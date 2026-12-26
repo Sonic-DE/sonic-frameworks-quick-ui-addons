@@ -42,8 +42,6 @@ QQC2.Dialog {
      */
     property bool resettable: false
 
-    property date _value: new Date()
-
     title: I18n.i18nc("@title:dialog", "Select time")
     standardButtons: root.resettable ? QQC2.DialogButtonBox.Reset | QQC2.DialogButtonBox.Cancel | QQC2.DialogButtonBox.Ok : QQC2.DialogButtonBox.Cancel | QQC2.DialogButtonBox.Ok
     modal: true
@@ -54,18 +52,14 @@ QQC2.Dialog {
         readonly property date _initialValue: isNaN(root.value.valueOf()) ? new Date() : root.value
         minutes: _initialValue.getMinutes()
         hours: _initialValue.getHours()
-        onMinutesChanged: {
-            root._value.setHours(hours, minutes);
-        }
-        onHoursChanged: {
-            root._value.setHours(hours, minutes);
-        }
     }
 
     background: Components.DialogRoundedBackground {}
 
     onAccepted: {
-        root.value = root._value;
+        const selected = new Date(popupContent._initialValue);
+        selected.setHours(popupContent.hours, popupContent.minutes);
+        root.value = selected;
         close();
     }
     onRejected: {
